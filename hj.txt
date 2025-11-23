@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pwani Oil CDC - MVP System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #003366;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    nav {
+      background: #f4f4f4;
+      padding: 1rem;
+      display: flex;
+      justify-content: space-around;
+    }
+    nav a {
+      text-decoration: none;
+      color: #003366;
+      font-weight: bold;
+    }
+    section {
+      padding: 2rem;
+    }
+    footer {
+      background: lightblue;
+      text-align: center;
+      padding: 1rem;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pwani Oil CDC - Sagana Town</h1>
+    <p>Minimum Viable Business Operations System</p>
+  </header>
+
+  <nav>
+    <a href="#transport">Transport & Logistics</a>
+    <a href="#weekly">Weekly Employee Reports</a>
+    <a href="#sales">Sales Entry</a>
+    <a href="#security">Security Management</a>
+    <a href="#access">Master Access</a>
+  </nav>
+
+  <section id="transport">
+    <h2>Transport & Logistics Report Module</h2>
+    <form>
+      <label>Driver Name:</label><br>
+      <input type="text" name="driver"><br><br>
+      <label>Daily Report:</label><br>
+      <textarea name="report"></textarea><br><br>
+      <label>Upload Photo:</label><br>
+      <input type="file" accept="image/*"><br><br>
+      <input type="password" placeholder="Enter Password (KCQ732U)">
+      <button type="submit">Submit Report</button>
+    </form>
+  </section>
+
+  <section id="weekly">
+    <h2>Weekly Employee Report Module</h2>
+    <form>
+      <label>Employee Name:</label><br>
+      <input type="text" name="employee"><br><br>
+      <label>Weekly Report:</label><br>
+      <textarea name="weekly"></textarea><br><br>
+      <input type="password" placeholder="Enter Personal Password">
+      <button type="submit">Submit Report</button>
+    </form>
+  </section>
+
+  <section id="sales">
+    <h2>Sales Entry Module</h2>
+    <form>
+      <label>Item Description:</label><br>
+      <input type="text" name="item"><br><br>
+      <label>Quantity:</label><br>
+      <input type="number" name="quantity"><br><br>
+      <label>Total:</label><br>
+      <input type="number" name="total"><br><br>
+      <button type="submit">Log Sale</button>
+    </form>
+  </section>
+
+  <section id="security">
+    <h2>Security Management Entry Module</h2>
+    <form>
+      <label>Incident Report:</label><br>
+      <textarea name="incident"></textarea><br><br>
+      <label>Upload Photo Evidence:</label><br>
+      <input type="file" accept="image/*"><br><br>
+      <button type="submit">Submit Security Log</button>
+    </form>
+  </section>
+
+  <section id="access">
+    <h2>Centralized Access Control</h2>
+    <form>
+      <input type="password" placeholder="Enter Master Access Password">
+      <button type="submit">Access Dashboard</button>
+    </form>
+  </section>
+
+  <footer>
+    In all our effort and blessing from God, we the CDC battalion will hold the dominance of all Pwani DC starting now and then<br>
+    #Twaweza na siku zote mbele pamoja!
+  </footer>
+</body>
+</html>
